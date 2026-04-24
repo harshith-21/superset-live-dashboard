@@ -1,0 +1,32 @@
+{
+  "schemaName": "upi_txns",
+  "dimensionFieldSpecs": [
+    { "name": "txn_id", "dataType": "STRING" },
+    { "name": "from_vpa", "dataType": "STRING" },
+    { "name": "to_vpa", "dataType": "STRING" },
+    { "name": "from_bank", "dataType": "STRING" },
+    { "name": "to_bank", "dataType": "STRING" },
+    { "name": "currency", "dataType": "STRING" },
+    { "name": "status", "dataType": "STRING" },
+    { "name": "failure_reason", "dataType": "STRING" },
+    { "name": "device", "dataType": "STRING" },
+    { "name": "app", "dataType": "STRING" },
+    { "name": "city", "dataType": "STRING" },
+    { "name": "area", "dataType": "STRING" },
+    { "name": "lat", "dataType": "DOUBLE" },
+    { "name": "lon", "dataType": "DOUBLE" },
+    { "name": "merchant_category", "dataType": "STRING" },
+    { "name": "is_p2p", "dataType": "BOOLEAN" }
+  ],
+  "metricFieldSpecs": [
+    { "name": "amount", "dataType": "DOUBLE" }
+  ],
+  "dateTimeFieldSpecs": [
+    {
+      "name": "ts",
+      "dataType": "TIMESTAMP",
+      "format": "1:MILLISECONDS:EPOCH",
+      "granularity": "1:MILLISECONDS"
+    }
+  ]
+}
