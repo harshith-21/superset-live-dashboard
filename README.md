@@ -16,26 +16,37 @@ Everything below assumes **this directory is the Git repository root** (paths st
 
 ## Screenshots
 
-_Add a few images here once you publish the demo — e.g. Superset overview, a time-series chart, Pinot table status, or the datagen rate in logs._
+![architecture](./media/architecture-go-kafka-pinot-superset.png)
+
+![superset dashboard](./media/dashboard.png)
 
 ---
 
 ## Demo video
 
-_Embed or link a short walkthrough (topic → table → load → chart) when you have one._
+[Demo video](https://youtu.be/LERng2lzx_0?si=63vcJyQlZtn7OYH7)
 
 ---
 
 ## Contents
 
-- [What you get](#what-you-get)
-- [Repository layout](#repository-layout)
-- [Prerequisites](#prerequisites)
-- [Quick start](#quick-start)
-- [Pipeline (step by step)](#pipeline-step-by-step)
-- [Configuration](#configuration)
-- [Resetting the demo](#resetting-the-demo)
-- [Further reading](#further-reading)
+- [Live dashboards — UPI stream demo](#live-dashboards--upi-stream-demo)
+  - [Overview](#overview)
+  - [Screenshots](#screenshots)
+  - [Demo video](#demo-video)
+  - [Contents](#contents)
+  - [What you get](#what-you-get)
+  - [Repository layout](#repository-layout)
+  - [Prerequisites](#prerequisites)
+  - [Quick start](#quick-start)
+  - [Pipeline (step by step)](#pipeline-step-by-step)
+    - [0. One-time prep](#0-one-time-prep)
+    - [1. Kafka — topic](#1-kafka--topic)
+    - [2. Pinot — schema + realtime table](#2-pinot--schema--realtime-table)
+    - [3. Datagen — load](#3-datagen--load)
+  - [Configuration](#configuration)
+  - [Resetting the demo](#resetting-the-demo)
+  - [Further reading](#further-reading)
 
 ---
 
